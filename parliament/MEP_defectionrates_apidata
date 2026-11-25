@@ -42,7 +42,7 @@ analysis_df = df[
     )
 ].copy()
 
-analysis_df = analysis_df[analysis_df["position"] != "DID_NOT_VOTE"].copy()
+#analysis_df = analysis_df[analysis_df["position"] != "DID_NOT_VOTE"].copy()
 
 df.to_csv("data/raw/votes_all.csv", index=False)
 
