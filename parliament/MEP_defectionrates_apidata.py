@@ -27,6 +27,8 @@ df = htv.get_votes_for_list(
     #facets =  # Return facet options for the given fields. Can be set multiple times (Allowed values are geo_areas, responsible_committees, topics, month)
 )
 
+df.to_parquet("data/raw/votes_all.parquet", index=False)
+
 # -----------------------------
 # 2. Optional: exclude non-votes and sort by topic or other filters
 # -----------------------------
@@ -44,7 +46,7 @@ analysis_df = df[
 
 #analysis_df = analysis_df[analysis_df["position"] != "DID_NOT_VOTE"].copy()
 
-df.to_csv("data/raw/votes_all.csv", index=False)
+
 
 # -----------------------------
 # 3. Calculate party majority position
